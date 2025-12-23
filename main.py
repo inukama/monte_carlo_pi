@@ -16,6 +16,7 @@ class Sampler:
         self.sampleNumber += 1
         return (x*x + y*y) < 1
 
+
 def main():
     sampleRate = 10 # Samples per second
 
@@ -58,8 +59,6 @@ def main():
         plt.draw()
 
     input("Press enter to continue...")
-            
-        
 
 
 if __name__ == "__main__":
